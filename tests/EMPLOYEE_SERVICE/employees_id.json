@@ -1,0 +1,49 @@
+[
+  {
+    "id": "d290f1ee-6c54-4b01-90e6-d701748f0851",
+    "jobTitle": "System Analyst",
+    "name": "John Smith",
+    "email": "john.smith@acme-corp.com",
+    "statusCode": 200,
+    "scenario": "Successful responses: OK"
+  },
+  {
+    "id": "d290f1ee-6c54-4b01-90e6-d701748f0851",
+    "jobTitle": "Senior Developer",
+    "name": "Jane Doe",
+    "email": "jane.doe@acme-corp.com",
+    "statusCode": 200,
+    "scenario": "Successful responses: OK"
+  },
+  {
+    "id": "d290f1ee-6c54-4b01-90e6-d701748f0851",
+    "name": "John Smith",
+    "email": "john.smith@acme-corp.com",
+    "statusCode": 400,
+    "scenario": "Bad Request - missing required jobTitle"
+  },
+  {
+    "id": "invalid-uuid-123",
+    "jobTitle": "System Analyst",
+    "name": "John Smith",
+    "email": "john.smith@acme-corp.com",
+    "statusCode": 404,
+    "scenario": "Client error responses: Not Found"
+  },
+  {
+    "id": "d290f1ee-6c54-4b01-90e6-d701748f0851",
+    "jobTitle": "",
+    "name": "John Smith",
+    "email": "john.smith@acme-corp.com",
+    "statusCode": 400,
+    "scenario": "Bad Request - invalid value for jobTitle"
+  },
+  {
+    "id": "11111111-2222-3333-4444-555555555555",
+    "jobTitle": "HR Manager",
+    "name": "Alice Green",
+    "email": "alice.green@acme-corp.com",
+    "statusCode": 200,
+    "scenario": "Successful responses: OK"
+  }
+]
