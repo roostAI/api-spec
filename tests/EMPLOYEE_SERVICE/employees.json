@@ -1,0 +1,67 @@
+[
+  {
+    "id": "emp001",
+    "jobTitle": "Software Engineer",
+    "statusCode": 201,
+    "scenario": "Successful responses: Created"
+  },
+  {
+    "id": "emp002",
+    "jobTitle": "Project Manager",
+    "name": "Alice Johnson",
+    "email": "alice.johnson@example.com",
+    "statusCode": 201,
+    "scenario": "Successful responses: Created"
+  },
+  {
+    "id": "emp003",
+    "jobTitle": "Business Analyst",
+    "email": "sam.baker@example.com",
+    "statusCode": 201,
+    "scenario": "Successful responses: Created"
+  },
+  {
+    "jobTitle": "QA Tester",
+    "name": "Evan Lee",
+    "email": "evan.lee@example.com",
+    "statusCode": 400,
+    "scenario": "Client error responses: Bad Request"
+  },
+  {
+    "id": "emp_invalid",
+    "jobTitle": "",
+    "statusCode": 400,
+    "scenario": "Client error responses: Bad Request"
+  },
+  {
+    "id": "emp004",
+    "jobTitle": 12345,
+    "statusCode": 400,
+    "scenario": "Client error responses: Bad Request"
+  },
+  {
+    "id": "emp005",
+    "jobTitle": "Designer",
+    "email": "wrong-email-format",
+    "statusCode": 400,
+    "scenario": "Client error responses: Bad Request"
+  },
+  {
+    "id": "emp001",
+    "jobTitle": "Software Engineer",
+    "statusCode": 409,
+    "scenario": "Client error responses: Conflict"
+  },
+  {
+    "id": "!@#$$%",
+    "jobTitle": "Administrator",
+    "statusCode": 400,
+    "scenario": "Client error responses: Bad Request"
+  },
+  {
+    "id": "emp999",
+    "jobTitle": "UnknownRole",
+    "statusCode": 400,
+    "scenario": "Client error responses: Bad Request"
+  }
+]
