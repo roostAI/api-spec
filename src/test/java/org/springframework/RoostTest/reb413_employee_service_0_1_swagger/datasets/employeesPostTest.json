@@ -1,0 +1,42 @@
+[
+  {
+    "id": "d290f1ee-6c54-4b01-90e6-d701748f0851",
+    "jobTitle": "System Analyst",
+    "name": "John Smith",
+    "email": "john.smith@acme-corp.com",
+    "expected_statusCode": 201,
+    "scenario": "Test a valid employee creation request"
+  },
+  {
+    "id": "d290f1ee-6c54-4b01-90e6-d701748f0851",
+    "jobTitle": "",
+    "name": "John Smith",
+    "email": "john.smith@acme-corp.com",
+    "expected_statusCode": 400,
+    "scenario": "Test an employee creation request with missing fields"
+  },
+  {
+    "id": "d290f1ee-6c54-4b01-90e6-d701748f0851",
+    "jobTitle": "System Analyst",
+    "name": "John Smith",
+    "email": "john.smith@acme-corp.com",
+    "expected_statusCode": 409,
+    "scenario": "Test a duplicate employee creation request"
+  },
+  {
+    "id": "d290f1ee-6c54-4b01-90e6-d701748f0851",
+    "jobTitle": "System Analyst",
+    "name": "",
+    "email": "john.smith@acme-corp.com",
+    "expected_statusCode": 400,
+    "scenario": "Test an employee creation request with missing fields"
+  },
+  {
+    "id": "d290f1ee-6c54-4b01-90e6-d701748f0851",
+    "jobTitle": "System Analyst",
+    "name": "John Smith",
+    "email": null,
+    "expected_statusCode": 400,
+    "scenario": "Test an employee creation request with null fields"
+  }
+]
