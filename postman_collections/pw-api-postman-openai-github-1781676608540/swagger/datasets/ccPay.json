@@ -1,0 +1,307 @@
+[
+  {
+    "koreUserId": "koreUser1",
+    "botId": "bot1",
+    "accountId": "acc1",
+    "customerId": 1045300,
+    "amount": "1000",
+    "currency": "USD",
+    "statusCode": 200,
+    "scenario": "Credit Card payment scheduled successfully"
+  },
+  {
+    "koreUserId": "koreUser2",
+    "botId": "bot2",
+    "accountId": "acc2",
+    "customerId": 1045301,
+    "amount": "2000",
+    "currency": "USD",
+    "sourceAccountId": "1042345",
+    "targetAccountId": "1042222",
+    "transactionType": 1,
+    "dueDate": "2022-12-31",
+    "statusCode": 200,
+    "scenario": "Credit Card payment scheduled successfully"
+  },
+  {
+    "koreUserId": "koreUser3",
+    "botId": "bot3",
+    "accountId": "acc3",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "koreUser4",
+    "botId": "bot4",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "koreUser5",
+    "botId": "bot5",
+    "accountId": "acc5",
+    "customerId": 1045305,
+    "amount": "5000",
+    "currency": "USD",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "koreUser6",
+    "botId": "bot6",
+    "accountId": "acc6",
+    "customerId": 1045306,
+    "amount": "6000",
+    "currency": "USD",
+    "sourceAccountId": "1042346",
+    "targetAccountId": "1042226",
+    "transactionType": 2,
+    "dueDate": "2022-12-30",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "koreUser7",
+    "botId": "bot7",
+    "accountId": "acc7",
+    "customerId": 1045307,
+    "amount": "7000",
+    "currency": "USD",
+    "statusCode": 200,
+    "scenario": "Credit Card payment scheduled successfully"
+  },
+  {
+    "koreUserId": "koreUser8",
+    "botId": "bot8",
+    "accountId": "acc8",
+    "customerId": 1045308,
+    "amount": "8000",
+    "currency": "USD",
+    "sourceAccountId": "1042348",
+    "targetAccountId": "1042228",
+    "transactionType": 3,
+    "dueDate": "2022-12-29",
+    "statusCode": 200,
+    "scenario": "Credit Card payment scheduled successfully"
+  },
+  {
+    "koreUserId": "koreUser9",
+    "botId": "bot9",
+    "accountId": "acc9",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "koreUser10",
+    "botId": "bot10",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "koreUser11",
+    "botId": "bot11",
+    "accountId": "acc11",
+    "customerId": 1045311,
+    "amount": "11000",
+    "currency": "USD",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "koreUser12",
+    "botId": "bot12",
+    "accountId": "acc12",
+    "customerId": 1045312,
+    "amount": "12000",
+    "currency": "USD",
+    "sourceAccountId": "1042352",
+    "targetAccountId": "1042232",
+    "transactionType": 4,
+    "dueDate": "2022-12-28",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "koreUser13",
+    "botId": "bot13",
+    "accountId": "acc13",
+    "customerId": 1045313,
+    "amount": "13000",
+    "currency": "USD",
+    "statusCode": 200,
+    "scenario": "Credit Card payment scheduled successfully"
+  },
+  {
+    "koreUserId": "koreUser14",
+    "botId": "bot14",
+    "accountId": "acc14",
+    "customerId": 1045314,
+    "amount": "14000",
+    "currency": "USD",
+    "sourceAccountId": "1042354",
+    "targetAccountId": "1042234",
+    "transactionType": 5,
+    "dueDate": "2022-12-27",
+    "statusCode": 200,
+    "scenario": "Credit Card payment scheduled successfully"
+  },
+  {
+    "koreUserId": "koreUser15",
+    "botId": "bot15",
+    "accountId": "acc15",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "koreUser16",
+    "botId": "bot16",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "koreUser17",
+    "botId": "bot17",
+    "accountId": "acc17",
+    "customerId": 1045317,
+    "amount": "17000",
+    "currency": "USD",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "koreUser18",
+    "botId": "bot18",
+    "accountId": "acc18",
+    "customerId": 1045318,
+    "amount": "18000",
+    "currency": "USD",
+    "sourceAccountId": "1042358",
+    "targetAccountId": "1042238",
+    "transactionType": 6,
+    "dueDate": "2022-12-26",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "koreUser19",
+    "botId": "bot19",
+    "accountId": "acc19",
+    "customerId": 1045319,
+    "amount": "19000",
+    "currency": "USD",
+    "statusCode": 200,
+    "scenario": "Credit Card payment scheduled successfully"
+  },
+  {
+    "koreUserId": "koreUser20",
+    "botId": "bot20",
+    "accountId": "acc20",
+    "customerId": 1045320,
+    "amount": "20000",
+    "currency": "USD",
+    "sourceAccountId": "1042360",
+    "targetAccountId": "1042240",
+    "transactionType": 7,
+    "dueDate": "2022-12-25",
+    "statusCode": 200,
+    "scenario": "Credit Card payment scheduled successfully"
+  },
+  {
+    "koreUserId": "koreUser21",
+    "botId": "bot21",
+    "accountId": "acc21",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "koreUser22",
+    "botId": "bot22",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "koreUser23",
+    "botId": "bot23",
+    "accountId": "acc23",
+    "customerId": 1045323,
+    "amount": "23000",
+    "currency": "USD",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "koreUser24",
+    "botId": "bot24",
+    "accountId": "acc24",
+    "customerId": 1045324,
+    "amount": "24000",
+    "currency": "USD",
+    "sourceAccountId": "1042364",
+    "targetAccountId": "1042244",
+    "transactionType": 8,
+    "dueDate": "2022-12-24",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "koreUser25",
+    "botId": "bot25",
+    "accountId": "acc25",
+    "customerId": 1045325,
+    "amount": "25000",
+    "currency": "USD",
+    "statusCode": 200,
+    "scenario": "Credit Card payment scheduled successfully"
+  },
+  {
+    "koreUserId": "koreUser26",
+    "botId": "bot26",
+    "accountId": "acc26",
+    "customerId": 1045326,
+    "amount": "26000",
+    "currency": "USD",
+    "sourceAccountId": "1042366",
+    "targetAccountId": "1042246",
+    "transactionType": 9,
+    "dueDate": "2022-12-23",
+    "statusCode": 200,
+    "scenario": "Credit Card payment scheduled successfully"
+  },
+  {
+    "koreUserId": "koreUser27",
+    "botId": "bot27",
+    "accountId": "acc27",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "koreUser28",
+    "botId": "bot28",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "koreUser29",
+    "botId": "bot29",
+    "accountId": "acc29",
+    "customerId": 1045329,
+    "amount": "29000",
+    "currency": "USD",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "koreUser30",
+    "botId": "bot30",
+    "accountId": "acc30",
+    "customerId": 1045330,
+    "amount": "30000",
+    "currency": "USD",
+    "sourceAccountId": "1042370",
+    "targetAccountId": "1042250",
+    "transactionType": 10,
+    "dueDate": "2022-12-22",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  }
+]
