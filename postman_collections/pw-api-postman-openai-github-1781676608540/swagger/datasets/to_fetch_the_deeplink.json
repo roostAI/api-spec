@@ -1,0 +1,263 @@
+[
+  {
+    "koreUserId": "KU123",
+    "botId": "B123",
+    "accountId": "A123",
+    "tenantId": "T123",
+    "environment": "production",
+    "channel": "web",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "KU124",
+    "botId": "B124",
+    "accountId": "A124",
+    "tenantId": "T124",
+    "environment": "staging",
+    "channel": "mobile",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "KU125",
+    "botId": "B125",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU126",
+    "botId": "B126",
+    "accountId": "A126",
+    "tenantId": "T126",
+    "environment": "development",
+    "channel": "web",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "KU127",
+    "botId": "B127",
+    "accountId": "A127",
+    "tenantId": "T127",
+    "environment": "production",
+    "channel": "mobile",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "KU128",
+    "botId": "B128",
+    "accountId": "A128",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU129",
+    "botId": "B129",
+    "accountId": "A129",
+    "tenantId": "T129",
+    "environment": "staging",
+    "channel": "web",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "KU130",
+    "botId": "B130",
+    "accountId": "A130",
+    "tenantId": "T130",
+    "environment": "development",
+    "channel": "mobile",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "KU131",
+    "botId": "B131",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU132",
+    "botId": "B132",
+    "accountId": "A132",
+    "tenantId": "T132",
+    "environment": "production",
+    "channel": "web",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "KU133",
+    "botId": "B133",
+    "accountId": "A133",
+    "tenantId": "T133",
+    "environment": "staging",
+    "channel": "mobile",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "KU134",
+    "botId": "B134",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU135",
+    "botId": "B135",
+    "accountId": "A135",
+    "tenantId": "T135",
+    "environment": "development",
+    "channel": "web",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "KU136",
+    "botId": "B136",
+    "accountId": "A136",
+    "tenantId": "T136",
+    "environment": "production",
+    "channel": "mobile",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "KU137",
+    "botId": "B137",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU138",
+    "botId": "B138",
+    "accountId": "A138",
+    "tenantId": "T138",
+    "environment": "staging",
+    "channel": "web",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "KU139",
+    "botId": "B139",
+    "accountId": "A139",
+    "tenantId": "T139",
+    "environment": "development",
+    "channel": "mobile",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "KU140",
+    "botId": "B140",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU141",
+    "botId": "B141",
+    "accountId": "A141",
+    "tenantId": "T141",
+    "environment": "production",
+    "channel": "web",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "KU142",
+    "botId": "B142",
+    "accountId": "A142",
+    "tenantId": "T142",
+    "environment": "staging",
+    "channel": "mobile",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "KU143",
+    "botId": "B143",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU144",
+    "botId": "B144",
+    "accountId": "A144",
+    "tenantId": "T144",
+    "environment": "development",
+    "channel": "web",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "KU145",
+    "botId": "B145",
+    "accountId": "A145",
+    "tenantId": "T145",
+    "environment": "production",
+    "channel": "mobile",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "KU146",
+    "botId": "B146",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU147",
+    "botId": "B147",
+    "accountId": "A147",
+    "tenantId": "T147",
+    "environment": "staging",
+    "channel": "web",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "KU148",
+    "botId": "B148",
+    "accountId": "A148",
+    "tenantId": "T148",
+    "environment": "development",
+    "channel": "mobile",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "KU149",
+    "botId": "B149",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU150",
+    "botId": "B150",
+    "accountId": "A150",
+    "tenantId": "T150",
+    "environment": "production",
+    "channel": "web",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "KU151",
+    "botId": "B151",
+    "accountId": "A151",
+    "tenantId": "T151",
+    "environment": "staging",
+    "channel": "mobile",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "KU152",
+    "botId": "B152",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  }
+]

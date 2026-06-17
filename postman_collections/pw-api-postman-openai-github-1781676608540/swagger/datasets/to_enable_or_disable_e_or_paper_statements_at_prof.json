@@ -1,0 +1,81 @@
+[
+  {
+    "koreUserId": "kore123",
+    "botId": "bot123",
+    "accountId": "acc123",
+    "customerId": 1045300,
+    "email": "John@gmail.com",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "kore124",
+    "botId": "bot124",
+    "accountId": "acc124",
+    "customerId": 1045301,
+    "email": "John1@gmail.com",
+    "secondaryEmail": "John2@gmail.com",
+    "subscribe": true,
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "botId": "bot125",
+    "accountId": "acc125",
+    "customerId": 1045302,
+    "email": "John3@gmail.com",
+    "statusCode": 400,
+    "scenario": "Bad Request"
+  },
+  {
+    "koreUserId": "kore126",
+    "botId": "bot126",
+    "accountId": "acc126",
+    "customerId": 1045303,
+    "email": "John4@gmail.com",
+    "secondaryEmail": "John5@gmail.com",
+    "subscribe": false,
+    "statusCode": 400,
+    "scenario": "Bad Request"
+  },
+  {
+    "koreUserId": "kore127",
+    "botId": "bot127",
+    "accountId": "acc127",
+    "customerId": 1045304,
+    "email": "John6@gmail.com",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "kore128",
+    "botId": "bot128",
+    "accountId": "acc128",
+    "customerId": 1045305,
+    "email": "John7@gmail.com",
+    "secondaryEmail": "John8@gmail.com",
+    "subscribe": true,
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "kore129",
+    "botId": "bot129",
+    "accountId": "acc129",
+    "customerId": 1045306,
+    "email": "John9@gmail.com",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "kore130",
+    "botId": "bot130",
+    "accountId": "acc130",
+    "customerId": 1045307,
+    "email": "John10@gmail.com",
+    "secondaryEmail": "John11@gmail.com",
+    "subscribe": false,
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  }
+]

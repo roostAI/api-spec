@@ -1,0 +1,316 @@
+[
+  {
+    "koreUserId": "KU123",
+    "botId": "BID321",
+    "userCode": "UC456",
+    "accountId": "AID654",
+    "statusCode": 200,
+    "scenario": "Scheduled transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU124",
+    "botId": "BID322",
+    "userCode": "UC457",
+    "accountId": "AID655",
+    "paymentId": "PID789",
+    "statusCode": 200,
+    "scenario": "Scheduled transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU125",
+    "botId": "BID323",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU126",
+    "botId": "BID324",
+    "userCode": "UC458",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU127",
+    "botId": "BID325",
+    "userCode": "UC459",
+    "accountId": "AID656",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU128",
+    "botId": "BID326",
+    "userCode": "UC460",
+    "accountId": "AID657",
+    "paymentId": "PID790",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU129",
+    "botId": "BID327",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU130",
+    "botId": "BID328",
+    "userCode": "UC461",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU131",
+    "botId": "BID329",
+    "userCode": "UC462",
+    "accountId": "AID658",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU132",
+    "botId": "BID330",
+    "userCode": "UC463",
+    "accountId": "AID659",
+    "paymentId": "PID791",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU133",
+    "botId": "BID331",
+    "userCode": "UC464",
+    "accountId": "AID660",
+    "paymentId": "PID792",
+    "updateTransferType": "all",
+    "statusCode": 200,
+    "scenario": "Scheduled transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU134",
+    "botId": "BID332",
+    "userCode": "UC465",
+    "accountId": "AID661",
+    "paymentId": "PID793",
+    "updateTransferType": "all",
+    "customerId": 1045300,
+    "statusCode": 200,
+    "scenario": "Scheduled transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU135",
+    "botId": "BID333",
+    "userCode": "UC466",
+    "accountId": "AID662",
+    "paymentId": "PID794",
+    "updateTransferType": "all",
+    "customerId": 1045301,
+    "sourceAccountId": "1042345",
+    "statusCode": 200,
+    "scenario": "Scheduled transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU136",
+    "botId": "BID334",
+    "userCode": "UC467",
+    "accountId": "AID663",
+    "paymentId": "PID795",
+    "updateTransferType": "all",
+    "customerId": 1045302,
+    "sourceAccountId": "1042346",
+    "statusCode": 200,
+    "scenario": "Scheduled transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU137",
+    "botId": "BID335",
+    "userCode": "UC468",
+    "accountId": "AID664",
+    "paymentId": "PID796",
+    "updateTransferType": "all",
+    "customerId": 1045303,
+    "sourceAccountId": "1042347",
+    "statusCode": 200,
+    "scenario": "Scheduled transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU138",
+    "botId": "BID336",
+    "userCode": "UC469",
+    "accountId": "AID665",
+    "paymentId": "PID797",
+    "updateTransferType": "all",
+    "customerId": 1045304,
+    "sourceAccountId": "1042348",
+    "statusCode": 200,
+    "scenario": "Scheduled transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU139",
+    "botId": "BID337",
+    "userCode": "UC470",
+    "accountId": "AID666",
+    "paymentId": "PID798",
+    "updateTransferType": "all",
+    "customerId": 1045305,
+    "sourceAccountId": "1042349",
+    "statusCode": 200,
+    "scenario": "Scheduled transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU140",
+    "botId": "BID338",
+    "userCode": "UC471",
+    "accountId": "AID667",
+    "paymentId": "PID799",
+    "updateTransferType": "all",
+    "customerId": 1045306,
+    "sourceAccountId": "1042350",
+    "statusCode": 200,
+    "scenario": "Scheduled transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU141",
+    "botId": "BID339",
+    "userCode": "UC472",
+    "accountId": "AID668",
+    "paymentId": "PID800",
+    "updateTransferType": "all",
+    "customerId": 1045307,
+    "sourceAccountId": "1042351",
+    "statusCode": 200,
+    "scenario": "Scheduled transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU142",
+    "botId": "BID340",
+    "userCode": "UC473",
+    "accountId": "AID669",
+    "paymentId": "PID801",
+    "updateTransferType": "all",
+    "customerId": 1045308,
+    "sourceAccountId": "1042352",
+    "statusCode": 200,
+    "scenario": "Scheduled transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU143",
+    "botId": "BID341",
+    "userCode": "UC474",
+    "accountId": "AID670",
+    "paymentId": "PID802",
+    "updateTransferType": "all",
+    "customerId": 1045309,
+    "sourceAccountId": "1042353",
+    "statusCode": 200,
+    "scenario": "Scheduled transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU144",
+    "botId": "BID342",
+    "userCode": "UC475",
+    "accountId": "AID671",
+    "paymentId": "PID803",
+    "updateTransferType": "all",
+    "customerId": 1045310,
+    "sourceAccountId": "1042354",
+    "statusCode": 200,
+    "scenario": "Scheduled transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU145",
+    "botId": "BID343",
+    "userCode": "UC476",
+    "accountId": "AID672",
+    "paymentId": "PID804",
+    "updateTransferType": "all",
+    "customerId": 1045311,
+    "sourceAccountId": "1042355",
+    "statusCode": 200,
+    "scenario": "Scheduled transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU146",
+    "botId": "BID344",
+    "userCode": "UC477",
+    "accountId": "AID673",
+    "paymentId": "PID805",
+    "updateTransferType": "all",
+    "customerId": 1045312,
+    "sourceAccountId": "1042356",
+    "statusCode": 200,
+    "scenario": "Scheduled transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU147",
+    "botId": "BID345",
+    "userCode": "UC478",
+    "accountId": "AID674",
+    "paymentId": "PID806",
+    "updateTransferType": "all",
+    "customerId": 1045313,
+    "sourceAccountId": "1042357",
+    "statusCode": 200,
+    "scenario": "Scheduled transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU148",
+    "botId": "BID346",
+    "userCode": "UC479",
+    "accountId": "AID675",
+    "paymentId": "PID807",
+    "updateTransferType": "all",
+    "customerId": 1045314,
+    "sourceAccountId": "1042358",
+    "statusCode": 200,
+    "scenario": "Scheduled transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU149",
+    "botId": "BID347",
+    "userCode": "UC480",
+    "accountId": "AID676",
+    "paymentId": "PID808",
+    "updateTransferType": "all",
+    "customerId": 1045315,
+    "sourceAccountId": "1042359",
+    "statusCode": 200,
+    "scenario": "Scheduled transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU150",
+    "botId": "BID348",
+    "userCode": "UC481",
+    "accountId": "AID677",
+    "paymentId": "PID809",
+    "updateTransferType": "all",
+    "customerId": 1045316,
+    "sourceAccountId": "1042360",
+    "statusCode": 200,
+    "scenario": "Scheduled transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU151",
+    "botId": "BID349",
+    "userCode": "UC482",
+    "accountId": "AID678",
+    "paymentId": "PID810",
+    "updateTransferType": "all",
+    "customerId": 1045317,
+    "sourceAccountId": "1042361",
+    "statusCode": 200,
+    "scenario": "Scheduled transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU152",
+    "botId": "BID350",
+    "userCode": "UC483",
+    "accountId": "AID679",
+    "paymentId": "PID811",
+    "updateTransferType": "all",
+    "customerId": 1045318,
+    "sourceAccountId": "1042362",
+    "statusCode": 200,
+    "scenario": "Scheduled transfer deleted successfully"
+  }
+]

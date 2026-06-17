@@ -1,0 +1,162 @@
+[
+  {
+    "koreUserId": "KU12345",
+    "botId": "BID123",
+    "accountId": "ACID123",
+    "accountName": "John Doe",
+    "accountNumber": [
+      "1042345"
+    ],
+    "customerId": 1045300,
+    "description": "Internal Transfer",
+    "requestSubType": "SubType1",
+    "requestType": "Type1",
+    "serviceType": "Service1",
+    "statusCode": 200,
+    "scenario": "Success"
+  },
+  {
+    "koreUserId": "KU12346",
+    "botId": "BID124",
+    "accountId": "ACID124",
+    "accountName": "Jane Doe",
+    "accountNumber": [
+      "1042346"
+    ],
+    "customerId": 1045301,
+    "description": "External Transfer",
+    "requestSubType": "SubType2",
+    "requestType": "Type2",
+    "serviceType": "Service2",
+    "statusCode": 200,
+    "scenario": "Success"
+  },
+  {
+    "koreUserId": "KU12347",
+    "botId": "BID125",
+    "accountId": "ACID125",
+    "accountName": "Sam Smith",
+    "accountNumber": [
+      "1042347"
+    ],
+    "customerId": 1045302,
+    "description": "Internal Transfer",
+    "requestSubType": "SubType3",
+    "requestType": "Type3",
+    "serviceType": "Service3",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU12348",
+    "botId": "BID126",
+    "accountId": "ACID126",
+    "accountName": "Emma Brown",
+    "accountNumber": [
+      "1042348"
+    ],
+    "customerId": 1045303,
+    "description": "External Transfer",
+    "requestSubType": "SubType4",
+    "requestType": "Type4",
+    "serviceType": "Service4",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU12349",
+    "botId": "BID127",
+    "accountId": "ACID127",
+    "accountName": "Oliver Johnson",
+    "accountNumber": [
+      "1042349"
+    ],
+    "customerId": 1045304,
+    "description": "Internal Transfer",
+    "requestSubType": "SubType5",
+    "requestType": "Type5",
+    "serviceType": "Service5",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU12350",
+    "botId": "BID128",
+    "accountId": "ACID128",
+    "accountName": "Sophia Williams",
+    "accountNumber": [
+      "1042350"
+    ],
+    "customerId": 1045305,
+    "description": "External Transfer",
+    "requestSubType": "SubType6",
+    "requestType": "Type6",
+    "serviceType": "Service6",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU12351",
+    "botId": "BID129",
+    "accountId": "ACID129",
+    "accountName": "Mia Jones",
+    "accountNumber": [
+      "1042351"
+    ],
+    "customerId": 1045306,
+    "description": "Internal Transfer",
+    "requestSubType": "SubType7",
+    "requestType": "Type7",
+    "serviceType": "Service7",
+    "statusCode": 200,
+    "scenario": "Success"
+  },
+  {
+    "koreUserId": "KU12352",
+    "botId": "BID130",
+    "accountId": "ACID130",
+    "accountName": "Lucas Brown",
+    "accountNumber": [
+      "1042352"
+    ],
+    "customerId": 1045307,
+    "description": "External Transfer",
+    "requestSubType": "SubType8",
+    "requestType": "Type8",
+    "serviceType": "Service8",
+    "statusCode": 200,
+    "scenario": "Success"
+  },
+  {
+    "koreUserId": "KU12353",
+    "botId": "BID131",
+    "accountId": "ACID131",
+    "accountName": "Ava Davis",
+    "accountNumber": [
+      "1042353"
+    ],
+    "customerId": 1045308,
+    "description": "Internal Transfer",
+    "requestSubType": "SubType9",
+    "requestType": "Type9",
+    "serviceType": "Service9",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU12354",
+    "botId": "BID132",
+    "accountId": "ACID132",
+    "accountName": "Ethan Wilson",
+    "accountNumber": [
+      "1042354"
+    ],
+    "customerId": 1045309,
+    "description": "External Transfer",
+    "requestSubType": "SubType10",
+    "requestType": "Type10",
+    "serviceType": "Service10",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  }
+]

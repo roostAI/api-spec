@@ -1,0 +1,212 @@
+[
+  {
+    "koreUserId": "KU12345",
+    "botId": "BOT12345",
+    "accountId": "AC12345",
+    "customerId": 1045300,
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "KU12346",
+    "botId": "BOT12346",
+    "accountId": "AC12346",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU12347",
+    "botId": "BOT12347",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU12348",
+    "botId": "BOT12348",
+    "accountId": "AC12348",
+    "customerId": 1045301,
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "KU12349",
+    "botId": "BOT12349",
+    "accountId": "AC12349",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU12350",
+    "botId": "BOT12350",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU12351",
+    "botId": "BOT12351",
+    "accountId": "AC12351",
+    "customerId": 1045302,
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "KU12352",
+    "botId": "BOT12352",
+    "accountId": "AC12352",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU12353",
+    "botId": "BOT12353",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU12354",
+    "botId": "BOT12354",
+    "accountId": "AC12354",
+    "customerId": 1045303,
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "KU12355",
+    "botId": "BOT12355",
+    "accountId": "AC12355",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU12356",
+    "botId": "BOT12356",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU12357",
+    "botId": "BOT12357",
+    "accountId": "AC12357",
+    "customerId": 1045304,
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "KU12358",
+    "botId": "BOT12358",
+    "accountId": "AC12358",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU12359",
+    "botId": "BOT12359",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU12360",
+    "botId": "BOT12360",
+    "accountId": "AC12360",
+    "customerId": 1045305,
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "KU12361",
+    "botId": "BOT12361",
+    "accountId": "AC12361",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU12362",
+    "botId": "BOT12362",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU12363",
+    "botId": "BOT12363",
+    "accountId": "AC12363",
+    "customerId": 1045306,
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "KU12364",
+    "botId": "BOT12364",
+    "accountId": "AC12364",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU12365",
+    "botId": "BOT12365",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU12366",
+    "botId": "BOT12366",
+    "accountId": "AC12366",
+    "customerId": 1045307,
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "KU12367",
+    "botId": "BOT12367",
+    "accountId": "AC12367",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU12368",
+    "botId": "BOT12368",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU12369",
+    "botId": "BOT12369",
+    "accountId": "AC12369",
+    "customerId": 1045308,
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "KU12370",
+    "botId": "BOT12370",
+    "accountId": "AC12370",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU12371",
+    "botId": "BOT12371",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU12372",
+    "botId": "BOT12372",
+    "accountId": "AC12372",
+    "customerId": 1045309,
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "KU12373",
+    "botId": "BOT12373",
+    "accountId": "AC12373",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU12374",
+    "botId": "BOT12374",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  }
+]
