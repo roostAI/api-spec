@@ -1,0 +1,280 @@
+[
+  {
+    "koreUserId": "KU123",
+    "botId": "BID123",
+    "userCode": "UC123",
+    "accountId": "AID123",
+    "statusCode": 200,
+    "scenario": "Recurring transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU124",
+    "botId": "BID124",
+    "userCode": "UC124",
+    "accountId": "AID124",
+    "paymentId": "PID124",
+    "updateTransferType": "all",
+    "statusCode": 200,
+    "scenario": "Recurring transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU125",
+    "botId": "BID125",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU126",
+    "botId": "BID126",
+    "userCode": "UC126",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU127",
+    "botId": "BID127",
+    "userCode": "UC127",
+    "accountId": "AID127",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU128",
+    "botId": "BID128",
+    "userCode": "UC128",
+    "accountId": "AID128",
+    "paymentId": "PID128",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU129",
+    "botId": "BID129",
+    "userCode": "UC129",
+    "accountId": "AID129",
+    "paymentId": "PID129",
+    "updateTransferType": "all",
+    "statusCode": 200,
+    "scenario": "Recurring transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU130",
+    "botId": "BID130",
+    "userCode": "UC130",
+    "accountId": "AID130",
+    "paymentId": "PID130",
+    "updateTransferType": "all",
+    "customerId": 1045300,
+    "sourceAccountId": "1042345",
+    "statusCode": 200,
+    "scenario": "Recurring transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU131",
+    "botId": "BID131",
+    "userCode": "UC131",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU132",
+    "botId": "BID132",
+    "userCode": "UC132",
+    "accountId": "AID132",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU133",
+    "botId": "BID133",
+    "userCode": "UC133",
+    "accountId": "AID133",
+    "paymentId": "PID133",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU134",
+    "botId": "BID134",
+    "userCode": "UC134",
+    "accountId": "AID134",
+    "paymentId": "PID134",
+    "updateTransferType": "all",
+    "statusCode": 200,
+    "scenario": "Recurring transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU135",
+    "botId": "BID135",
+    "userCode": "UC135",
+    "accountId": "AID135",
+    "paymentId": "PID135",
+    "updateTransferType": "all",
+    "customerId": 1045300,
+    "sourceAccountId": "1042345",
+    "statusCode": 200,
+    "scenario": "Recurring transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU136",
+    "botId": "BID136",
+    "userCode": "UC136",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU137",
+    "botId": "BID137",
+    "userCode": "UC137",
+    "accountId": "AID137",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU138",
+    "botId": "BID138",
+    "userCode": "UC138",
+    "accountId": "AID138",
+    "paymentId": "PID138",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU139",
+    "botId": "BID139",
+    "userCode": "UC139",
+    "accountId": "AID139",
+    "paymentId": "PID139",
+    "updateTransferType": "all",
+    "statusCode": 200,
+    "scenario": "Recurring transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU140",
+    "botId": "BID140",
+    "userCode": "UC140",
+    "accountId": "AID140",
+    "paymentId": "PID140",
+    "updateTransferType": "all",
+    "customerId": 1045300,
+    "sourceAccountId": "1042345",
+    "statusCode": 200,
+    "scenario": "Recurring transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU141",
+    "botId": "BID141",
+    "userCode": "UC141",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU142",
+    "botId": "BID142",
+    "userCode": "UC142",
+    "accountId": "AID142",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU143",
+    "botId": "BID143",
+    "userCode": "UC143",
+    "accountId": "AID143",
+    "paymentId": "PID143",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU144",
+    "botId": "BID144",
+    "userCode": "UC144",
+    "accountId": "AID144",
+    "paymentId": "PID144",
+    "updateTransferType": "all",
+    "statusCode": 200,
+    "scenario": "Recurring transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU145",
+    "botId": "BID145",
+    "userCode": "UC145",
+    "accountId": "AID145",
+    "paymentId": "PID145",
+    "updateTransferType": "all",
+    "customerId": 1045300,
+    "sourceAccountId": "1042345",
+    "statusCode": 200,
+    "scenario": "Recurring transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU146",
+    "botId": "BID146",
+    "userCode": "UC146",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU147",
+    "botId": "BID147",
+    "userCode": "UC147",
+    "accountId": "AID147",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU148",
+    "botId": "BID148",
+    "userCode": "UC148",
+    "accountId": "AID148",
+    "paymentId": "PID148",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU149",
+    "botId": "BID149",
+    "userCode": "UC149",
+    "accountId": "AID149",
+    "paymentId": "PID149",
+    "updateTransferType": "all",
+    "statusCode": 200,
+    "scenario": "Recurring transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU150",
+    "botId": "BID150",
+    "userCode": "UC150",
+    "accountId": "AID150",
+    "paymentId": "PID150",
+    "updateTransferType": "all",
+    "customerId": 1045300,
+    "sourceAccountId": "1042345",
+    "statusCode": 200,
+    "scenario": "Recurring transfer deleted successfully"
+  },
+  {
+    "koreUserId": "KU151",
+    "botId": "BID151",
+    "userCode": "UC151",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU152",
+    "botId": "BID152",
+    "userCode": "UC152",
+    "accountId": "AID152",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU153",
+    "botId": "BID153",
+    "userCode": "UC153",
+    "accountId": "AID153",
+    "paymentId": "PID153",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  }
+]

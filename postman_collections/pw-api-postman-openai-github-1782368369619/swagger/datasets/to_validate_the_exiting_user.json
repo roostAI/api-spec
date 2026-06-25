@@ -1,0 +1,245 @@
+[
+  {
+    "koreUserId": "user1",
+    "botId": "bot1",
+    "accountId": "acc1",
+    "sourcePin": "1234",
+    "targetPin": "5678",
+    "statusCode": 200,
+    "scenario": "PINs matched"
+  },
+  {
+    "koreUserId": "user2",
+    "botId": "bot2",
+    "accountId": "acc2",
+    "sourcePin": "2345",
+    "targetPin": "6789",
+    "statusCode": 200,
+    "scenario": "PINs matched"
+  },
+  {
+    "koreUserId": "user3",
+    "botId": "bot3",
+    "accountId": "acc3",
+    "sourcePin": "3456",
+    "targetPin": "7890",
+    "statusCode": 200,
+    "scenario": "PINs matched"
+  },
+  {
+    "koreUserId": "user4",
+    "botId": "bot4",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user5",
+    "accountId": "acc5",
+    "sourcePin": "4567",
+    "targetPin": "8901",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user6",
+    "botId": "bot6",
+    "accountId": "acc6",
+    "sourcePin": "5678",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user7",
+    "botId": "bot7",
+    "accountId": "acc7",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "user8",
+    "botId": "bot8",
+    "sourcePin": "6789",
+    "targetPin": "9012",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "user9",
+    "accountId": "acc9",
+    "sourcePin": "7890",
+    "targetPin": "0123",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "user10",
+    "botId": "bot10",
+    "accountId": "acc10",
+    "sourcePin": "8901",
+    "targetPin": "1234",
+    "statusCode": 200,
+    "scenario": "PINs matched"
+  },
+  {
+    "koreUserId": "user11",
+    "botId": "bot11",
+    "accountId": "acc11",
+    "sourcePin": "9012",
+    "targetPin": "2345",
+    "statusCode": 200,
+    "scenario": "PINs matched"
+  },
+  {
+    "koreUserId": "user12",
+    "botId": "bot12",
+    "accountId": "acc12",
+    "sourcePin": "0123",
+    "targetPin": "3456",
+    "statusCode": 200,
+    "scenario": "PINs matched"
+  },
+  {
+    "koreUserId": "user13",
+    "botId": "bot13",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user14",
+    "accountId": "acc14",
+    "sourcePin": "1234",
+    "targetPin": "4567",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user15",
+    "botId": "bot15",
+    "accountId": "acc15",
+    "sourcePin": "2345",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user16",
+    "botId": "bot16",
+    "accountId": "acc16",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "user17",
+    "botId": "bot17",
+    "sourcePin": "3456",
+    "targetPin": "5678",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "user18",
+    "accountId": "acc18",
+    "sourcePin": "4567",
+    "targetPin": "6789",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "user19",
+    "botId": "bot19",
+    "accountId": "acc19",
+    "sourcePin": "5678",
+    "targetPin": "7890",
+    "statusCode": 200,
+    "scenario": "PINs matched"
+  },
+  {
+    "koreUserId": "user20",
+    "botId": "bot20",
+    "accountId": "acc20",
+    "sourcePin": "6789",
+    "targetPin": "8901",
+    "statusCode": 200,
+    "scenario": "PINs matched"
+  },
+  {
+    "koreUserId": "user21",
+    "botId": "bot21",
+    "accountId": "acc21",
+    "sourcePin": "7890",
+    "targetPin": "9012",
+    "statusCode": 200,
+    "scenario": "PINs matched"
+  },
+  {
+    "koreUserId": "user22",
+    "botId": "bot22",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user23",
+    "accountId": "acc23",
+    "sourcePin": "8901",
+    "targetPin": "0123",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user24",
+    "botId": "bot24",
+    "accountId": "acc24",
+    "sourcePin": "9012",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user25",
+    "botId": "bot25",
+    "accountId": "acc25",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "user26",
+    "botId": "bot26",
+    "sourcePin": "0123",
+    "targetPin": "1234",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "user27",
+    "accountId": "acc27",
+    "sourcePin": "1234",
+    "targetPin": "2345",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "user28",
+    "botId": "bot28",
+    "accountId": "acc28",
+    "sourcePin": "2345",
+    "targetPin": "3456",
+    "statusCode": 200,
+    "scenario": "PINs matched"
+  },
+  {
+    "koreUserId": "user29",
+    "botId": "bot29",
+    "accountId": "acc29",
+    "sourcePin": "3456",
+    "targetPin": "4567",
+    "statusCode": 200,
+    "scenario": "PINs matched"
+  },
+  {
+    "koreUserId": "user30",
+    "botId": "bot30",
+    "accountId": "acc30",
+    "sourcePin": "4567",
+    "targetPin": "5678",
+    "statusCode": 200,
+    "scenario": "PINs matched"
+  }
+]

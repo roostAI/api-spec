@@ -1,0 +1,301 @@
+[
+  {
+    "koreUserId": "user1",
+    "botId": "bot1",
+    "accountId": "acc1",
+    "customerId": 1045300,
+    "numberOfChequeBooks": 2,
+    "numberOfLeaves": 50,
+    "accountNumber": [
+      "1042345"
+    ],
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "user2",
+    "botId": "bot2",
+    "accountId": "acc2",
+    "customerId": 1045301,
+    "numberOfChequeBooks": 1,
+    "numberOfLeaves": 25,
+    "accountNumber": [
+      "1042346"
+    ],
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "user3",
+    "botId": "bot3",
+    "accountId": "acc3",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user4",
+    "botId": "bot4",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "user5",
+    "botId": "bot5",
+    "accountId": "acc5",
+    "customerId": 1045302,
+    "numberOfChequeBooks": 3,
+    "numberOfLeaves": 75,
+    "accountNumber": [
+      "1042347"
+    ],
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "user6",
+    "botId": "bot6",
+    "accountId": "acc6",
+    "customerId": 1045303,
+    "numberOfChequeBooks": 4,
+    "numberOfLeaves": 100,
+    "accountNumber": [
+      "1042348"
+    ],
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "user7",
+    "botId": "bot7",
+    "accountId": "acc7",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user8",
+    "botId": "bot8",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "user9",
+    "botId": "bot9",
+    "accountId": "acc9",
+    "customerId": 1045304,
+    "numberOfChequeBooks": 5,
+    "numberOfLeaves": 125,
+    "accountNumber": [
+      "1042349"
+    ],
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "user10",
+    "botId": "bot10",
+    "accountId": "acc10",
+    "customerId": 1045305,
+    "numberOfChequeBooks": 6,
+    "numberOfLeaves": 150,
+    "accountNumber": [
+      "1042350"
+    ],
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "user11",
+    "botId": "bot11",
+    "accountId": "acc11",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user12",
+    "botId": "bot12",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "user13",
+    "botId": "bot13",
+    "accountId": "acc13",
+    "customerId": 1045306,
+    "numberOfChequeBooks": 7,
+    "numberOfLeaves": 175,
+    "accountNumber": [
+      "1042351"
+    ],
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "user14",
+    "botId": "bot14",
+    "accountId": "acc14",
+    "customerId": 1045307,
+    "numberOfChequeBooks": 8,
+    "numberOfLeaves": 200,
+    "accountNumber": [
+      "1042352"
+    ],
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "user15",
+    "botId": "bot15",
+    "accountId": "acc15",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user16",
+    "botId": "bot16",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "user17",
+    "botId": "bot17",
+    "accountId": "acc17",
+    "customerId": 1045308,
+    "numberOfChequeBooks": 9,
+    "numberOfLeaves": 225,
+    "accountNumber": [
+      "1042353"
+    ],
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "user18",
+    "botId": "bot18",
+    "accountId": "acc18",
+    "customerId": 1045309,
+    "numberOfChequeBooks": 10,
+    "numberOfLeaves": 250,
+    "accountNumber": [
+      "1042354"
+    ],
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "user19",
+    "botId": "bot19",
+    "accountId": "acc19",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user20",
+    "botId": "bot20",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "user21",
+    "botId": "bot21",
+    "accountId": "acc21",
+    "customerId": 1045310,
+    "numberOfChequeBooks": 11,
+    "numberOfLeaves": 275,
+    "accountNumber": [
+      "1042355"
+    ],
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "user22",
+    "botId": "bot22",
+    "accountId": "acc22",
+    "customerId": 1045311,
+    "numberOfChequeBooks": 12,
+    "numberOfLeaves": 300,
+    "accountNumber": [
+      "1042356"
+    ],
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "user23",
+    "botId": "bot23",
+    "accountId": "acc23",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user24",
+    "botId": "bot24",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "user25",
+    "botId": "bot25",
+    "accountId": "acc25",
+    "customerId": 1045312,
+    "numberOfChequeBooks": 13,
+    "numberOfLeaves": 325,
+    "accountNumber": [
+      "1042357"
+    ],
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "user26",
+    "botId": "bot26",
+    "accountId": "acc26",
+    "customerId": 1045313,
+    "numberOfChequeBooks": 14,
+    "numberOfLeaves": 350,
+    "accountNumber": [
+      "1042358"
+    ],
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "user27",
+    "botId": "bot27",
+    "accountId": "acc27",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user28",
+    "botId": "bot28",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "user29",
+    "botId": "bot29",
+    "accountId": "acc29",
+    "customerId": 1045314,
+    "numberOfChequeBooks": 15,
+    "numberOfLeaves": 375,
+    "accountNumber": [
+      "1042359"
+    ],
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "user30",
+    "botId": "bot30",
+    "accountId": "acc30",
+    "customerId": 1045315,
+    "numberOfChequeBooks": 16,
+    "numberOfLeaves": 400,
+    "accountNumber": [
+      "1042360"
+    ],
+    "statusCode": 200,
+    "scenario": "successful operation"
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "koreUserId": "user1",
+    "botId": "bot1",
+    "accountId": "acc1",
+    "customerId": 1045300,
+    "sourceAccountId": "1042345",
+    "amount": "1042222",
+    "currency": "USD",
+    "statusCode": 200,
+    "scenario": "Deposit success"
+  },
+  {
+    "koreUserId": "user2",
+    "botId": "bot2",
+    "accountId": "acc2",
+    "customerId": 1045301,
+    "sourceAccountId": "1042346",
+    "amount": "1042223",
+    "currency": "EUR",
+    "statusCode": 200,
+    "scenario": "Deposit success"
+  },
+  {
+    "koreUserId": "user3",
+    "botId": "bot3",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user4",
+    "botId": "bot4",
+    "accountId": "acc4",
+    "customerId": 1045302,
+    "sourceAccountId": "1042347",
+    "amount": "1042224",
+    "currency": "GBP",
+    "statusCode": 200,
+    "scenario": "Deposit success"
+  },
+  {
+    "koreUserId": "user5",
+    "botId": "bot5",
+    "accountId": "acc5",
+    "customerId": 1045303,
+    "sourceAccountId": "1042348",
+    "amount": "1042225",
+    "currency": "JPY",
+    "statusCode": 200,
+    "scenario": "Deposit success"
+  },
+  {
+    "koreUserId": "user6",
+    "botId": "bot6",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user7",
+    "botId": "bot7",
+    "accountId": "acc7",
+    "customerId": 1045304,
+    "sourceAccountId": "1042349",
+    "amount": "1042226",
+    "currency": "CAD",
+    "statusCode": 200,
+    "scenario": "Deposit success"
+  },
+  {
+    "koreUserId": "user8",
+    "botId": "bot8",
+    "accountId": "acc8",
+    "customerId": 1045305,
+    "sourceAccountId": "1042350",
+    "amount": "1042227",
+    "currency": "AUD",
+    "statusCode": 200,
+    "scenario": "Deposit success"
+  },
+  {
+    "koreUserId": "user9",
+    "botId": "bot9",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user10",
+    "botId": "bot10",
+    "accountId": "acc10",
+    "customerId": 1045306,
+    "sourceAccountId": "1042351",
+    "amount": "1042228",
+    "currency": "INR",
+    "statusCode": 200,
+    "scenario": "Deposit success"
+  },
+  {
+    "koreUserId": "user11",
+    "botId": "bot11",
+    "accountId": "acc11",
+    "customerId": 1045307,
+    "sourceAccountId": "1042352",
+    "amount": "1042229",
+    "currency": "CNY",
+    "statusCode": 200,
+    "scenario": "Deposit success"
+  },
+  {
+    "koreUserId": "user12",
+    "botId": "bot12",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user13",
+    "botId": "bot13",
+    "accountId": "acc13",
+    "customerId": 1045308,
+    "sourceAccountId": "1042353",
+    "amount": "1042230",
+    "currency": "BRL",
+    "statusCode": 200,
+    "scenario": "Deposit success"
+  },
+  {
+    "koreUserId": "user14",
+    "botId": "bot14",
+    "accountId": "acc14",
+    "customerId": 1045309,
+    "sourceAccountId": "1042354",
+    "amount": "1042231",
+    "currency": "ZAR",
+    "statusCode": 200,
+    "scenario": "Deposit success"
+  },
+  {
+    "koreUserId": "user15",
+    "botId": "bot15",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user16",
+    "botId": "bot16",
+    "accountId": "acc16",
+    "customerId": 1045310,
+    "sourceAccountId": "1042355",
+    "amount": "1042232",
+    "currency": "RUB",
+    "statusCode": 200,
+    "scenario": "Deposit success"
+  },
+  {
+    "koreUserId": "user17",
+    "botId": "bot17",
+    "accountId": "acc17",
+    "customerId": 1045311,
+    "sourceAccountId": "1042356",
+    "amount": "1042233",
+    "currency": "MXN",
+    "statusCode": 200,
+    "scenario": "Deposit success"
+  },
+  {
+    "koreUserId": "user18",
+    "botId": "bot18",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user19",
+    "botId": "bot19",
+    "accountId": "acc19",
+    "customerId": 1045312,
+    "sourceAccountId": "1042357",
+    "amount": "1042234",
+    "currency": "CHF",
+    "statusCode": 200,
+    "scenario": "Deposit success"
+  },
+  {
+    "koreUserId": "user20",
+    "botId": "bot20",
+    "accountId": "acc20",
+    "customerId": 1045313,
+    "sourceAccountId": "1042358",
+    "amount": "1042235",
+    "currency": "SGD",
+    "statusCode": 200,
+    "scenario": "Deposit success"
+  },
+  {
+    "koreUserId": "user21",
+    "botId": "bot21",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user22",
+    "botId": "bot22",
+    "accountId": "acc22",
+    "customerId": 1045314,
+    "sourceAccountId": "1042359",
+    "amount": "1042236",
+    "currency": "HKD",
+    "statusCode": 200,
+    "scenario": "Deposit success"
+  },
+  {
+    "koreUserId": "user23",
+    "botId": "bot23",
+    "accountId": "acc23",
+    "customerId": 1045315,
+    "sourceAccountId": "1042360",
+    "amount": "1042237",
+    "currency": "SEK",
+    "statusCode": 200,
+    "scenario": "Deposit success"
+  },
+  {
+    "koreUserId": "user24",
+    "botId": "bot24",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user25",
+    "botId": "bot25",
+    "accountId": "acc25",
+    "customerId": 1045316,
+    "sourceAccountId": "1042361",
+    "amount": "1042238",
+    "currency": "NZD",
+    "statusCode": 200,
+    "scenario": "Deposit success"
+  },
+  {
+    "koreUserId": "user26",
+    "botId": "bot26",
+    "accountId": "acc26",
+    "customerId": 1045317,
+    "sourceAccountId": "1042362",
+    "amount": "1042239",
+    "currency": "THB",
+    "statusCode": 200,
+    "scenario": "Deposit success"
+  },
+  {
+    "koreUserId": "user27",
+    "botId": "bot27",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user28",
+    "botId": "bot28",
+    "accountId": "acc28",
+    "customerId": 1045318,
+    "sourceAccountId": "1042363",
+    "amount": "1042240",
+    "currency": "TRY",
+    "statusCode": 200,
+    "scenario": "Deposit success"
+  },
+  {
+    "koreUserId": "user29",
+    "botId": "bot29",
+    "accountId": "acc29",
+    "customerId": 1045319,
+    "sourceAccountId": "1042364",
+    "amount": "1042241",
+    "currency": "PLN",
+    "statusCode": 200,
+    "scenario": "Deposit success"
+  },
+  {
+    "koreUserId": "user30",
+    "botId": "bot30",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  }
+]

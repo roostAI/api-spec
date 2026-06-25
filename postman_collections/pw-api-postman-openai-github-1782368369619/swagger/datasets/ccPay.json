@@ -1,0 +1,282 @@
+[
+  {
+    "koreUserId": "KU12345",
+    "botId": "BOT123",
+    "accountId": "ACC123",
+    "customerId": 1045300,
+    "amount": "1000",
+    "currency": "USD",
+    "sourceAccountId": "1042345",
+    "targetAccountId": "1042222",
+    "transactionType": 1,
+    "dueDate": "2022-12-31",
+    "statusCode": 200,
+    "scenario": "Credit Card payment scheduled successfully"
+  },
+  {
+    "koreUserId": "KU12346",
+    "botId": "BOT124",
+    "accountId": "ACC124",
+    "customerId": 1045301,
+    "amount": "2000",
+    "currency": "EUR",
+    "sourceAccountId": "1042346",
+    "targetAccountId": "1042223",
+    "transactionType": 2,
+    "dueDate": "2022-11-30",
+    "statusCode": 200,
+    "scenario": "Credit Card payment scheduled successfully"
+  },
+  {
+    "koreUserId": "KU12347",
+    "botId": "BOT125",
+    "accountId": "ACC125",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU12348",
+    "botId": "BOT126",
+    "accountId": "ACC126",
+    "customerId": 1045302,
+    "amount": "3000",
+    "currency": "GBP",
+    "sourceAccountId": "1042347",
+    "targetAccountId": "1042224",
+    "transactionType": 3,
+    "dueDate": "2022-10-31",
+    "statusCode": 200,
+    "scenario": "Credit Card payment scheduled successfully"
+  },
+  {
+    "koreUserId": "KU12349",
+    "botId": "BOT127",
+    "accountId": "ACC127",
+    "customerId": 1045303,
+    "amount": "4000",
+    "currency": "JPY",
+    "sourceAccountId": "1042348",
+    "targetAccountId": "1042225",
+    "transactionType": 4,
+    "dueDate": "2022-09-30",
+    "statusCode": 200,
+    "scenario": "Credit Card payment scheduled successfully"
+  },
+  {
+    "koreUserId": "KU12350",
+    "botId": "BOT128",
+    "accountId": "ACC128",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU12351",
+    "botId": "BOT129",
+    "accountId": "ACC129",
+    "customerId": 1045304,
+    "amount": "5000",
+    "currency": "CAD",
+    "sourceAccountId": "1042349",
+    "targetAccountId": "1042226",
+    "transactionType": 5,
+    "dueDate": "2022-08-31",
+    "statusCode": 200,
+    "scenario": "Credit Card payment scheduled successfully"
+  },
+  {
+    "koreUserId": "KU12352",
+    "botId": "BOT130",
+    "accountId": "ACC130",
+    "customerId": 1045305,
+    "amount": "6000",
+    "currency": "AUD",
+    "sourceAccountId": "1042350",
+    "targetAccountId": "1042227",
+    "transactionType": 6,
+    "dueDate": "2022-07-31",
+    "statusCode": 200,
+    "scenario": "Credit Card payment scheduled successfully"
+  },
+  {
+    "koreUserId": "KU12353",
+    "botId": "BOT131",
+    "accountId": "ACC131",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU12354",
+    "botId": "BOT132",
+    "accountId": "ACC132",
+    "customerId": 1045306,
+    "amount": "7000",
+    "currency": "NZD",
+    "sourceAccountId": "1042351",
+    "targetAccountId": "1042228",
+    "transactionType": 7,
+    "dueDate": "2022-06-30",
+    "statusCode": 200,
+    "scenario": "Credit Card payment scheduled successfully"
+  },
+  {
+    "koreUserId": "KU12355",
+    "botId": "BOT133",
+    "accountId": "ACC133",
+    "customerId": 1045307,
+    "amount": "8000",
+    "currency": "CHF",
+    "sourceAccountId": "1042352",
+    "targetAccountId": "1042229",
+    "transactionType": 8,
+    "dueDate": "2022-05-31",
+    "statusCode": 200,
+    "scenario": "Credit Card payment scheduled successfully"
+  },
+  {
+    "koreUserId": "KU12356",
+    "botId": "BOT134",
+    "accountId": "ACC134",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU12357",
+    "botId": "BOT135",
+    "accountId": "ACC135",
+    "customerId": 1045308,
+    "amount": "9000",
+    "currency": "SGD",
+    "sourceAccountId": "1042353",
+    "targetAccountId": "1042230",
+    "transactionType": 9,
+    "dueDate": "2022-04-30",
+    "statusCode": 200,
+    "scenario": "Credit Card payment scheduled successfully"
+  },
+  {
+    "koreUserId": "KU12358",
+    "botId": "BOT136",
+    "accountId": "ACC136",
+    "customerId": 1045309,
+    "amount": "10000",
+    "currency": "HKD",
+    "sourceAccountId": "1042354",
+    "targetAccountId": "1042231",
+    "transactionType": 10,
+    "dueDate": "2022-03-31",
+    "statusCode": 200,
+    "scenario": "Credit Card payment scheduled successfully"
+  },
+  {
+    "koreUserId": "KU12359",
+    "botId": "BOT137",
+    "accountId": "ACC137",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU12360",
+    "botId": "BOT138",
+    "accountId": "ACC138",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU12361",
+    "botId": "BOT139",
+    "accountId": "ACC139",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU12362",
+    "botId": "BOT140",
+    "accountId": "ACC140",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU12363",
+    "botId": "BOT141",
+    "accountId": "ACC141",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU12364",
+    "botId": "BOT142",
+    "accountId": "ACC142",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU12365",
+    "botId": "BOT143",
+    "accountId": "ACC143",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU12366",
+    "botId": "BOT144",
+    "accountId": "ACC144",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU12367",
+    "botId": "BOT145",
+    "accountId": "ACC145",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU12368",
+    "botId": "BOT146",
+    "accountId": "ACC146",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU12369",
+    "botId": "BOT147",
+    "accountId": "ACC147",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU12370",
+    "botId": "BOT148",
+    "accountId": "ACC148",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU12371",
+    "botId": "BOT149",
+    "accountId": "ACC149",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU12372",
+    "botId": "BOT150",
+    "accountId": "ACC150",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU12373",
+    "botId": "BOT151",
+    "accountId": "ACC151",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU12374",
+    "botId": "BOT152",
+    "accountId": "ACC152",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  }
+]

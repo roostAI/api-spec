@@ -1,0 +1,104 @@
+[
+  {
+    "koreUserId": "user123",
+    "botId": "bot456",
+    "accountId": "acc789",
+    "tenantId": "tenant1011",
+    "environment": "prod",
+    "channel": "web",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "user124",
+    "botId": "bot457",
+    "accountId": "acc790",
+    "tenantId": "tenant1012",
+    "environment": "dev",
+    "channel": "mobile",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "user125",
+    "botId": "bot458",
+    "accountId": "acc791",
+    "tenantId": "tenant1013",
+    "environment": "test",
+    "channel": "web",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "user126",
+    "botId": "bot459",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user127",
+    "botId": "bot460",
+    "accountId": "acc792",
+    "tenantId": "tenant1014",
+    "environment": "prod",
+    "channel": "web",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user128",
+    "botId": "bot461",
+    "accountId": "acc793",
+    "tenantId": "tenant1015",
+    "environment": "dev",
+    "channel": "mobile",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user129",
+    "botId": "bot462",
+    "accountId": "acc794",
+    "tenantId": "tenant1016",
+    "environment": "test",
+    "channel": "web",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "user130",
+    "botId": "bot463",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "user131",
+    "botId": "bot464",
+    "accountId": "acc795",
+    "tenantId": "tenant1017",
+    "environment": "prod",
+    "channel": "web",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "user132",
+    "botId": "bot465",
+    "accountId": "acc796",
+    "tenantId": "tenant1018",
+    "environment": "dev",
+    "channel": "mobile",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "user133",
+    "botId": "bot466",
+    "accountId": "acc797",
+    "tenantId": "tenant1019",
+    "environment": "test",
+    "channel": "web",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  }
+]
