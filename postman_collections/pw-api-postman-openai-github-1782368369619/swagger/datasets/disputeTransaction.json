@@ -1,0 +1,122 @@
+[
+  {
+    "koreUserId": "koreUser1",
+    "botId": "bot1",
+    "accountId": "account1",
+    "customerId": 1045300,
+    "transactionsData_0.reasonCode": "RC1",
+    "transactionsData_0.transactionId": "TID1",
+    "emailId": "John@yahoo.com",
+    "statusCode": 200,
+    "scenario": "Dispute Transactions reported successfully"
+  },
+  {
+    "koreUserId": "koreUser2",
+    "botId": "bot2",
+    "accountId": "account2",
+    "customerId": 1045301,
+    "transactionsData_0.reasonCode": "RC2",
+    "transactionsData_0.transactionId": "TID2",
+    "transactionsData_1.reasonCode": "RC3",
+    "transactionsData_1.transactionId": "TID3",
+    "emailId": "Jane@yahoo.com",
+    "statusCode": 200,
+    "scenario": "Dispute Transactions reported successfully"
+  },
+  {
+    "koreUserId": "koreUser3",
+    "botId": "bot3",
+    "accountId": "account3",
+    "customerId": 1045302,
+    "transactionsData_0.reasonCode": "RC4",
+    "transactionsData_0.transactionId": "TID4",
+    "transactionsData_1.reasonCode": "RC5",
+    "transactionsData_1.transactionId": "TID5",
+    "statusCode": 400,
+    "scenario": "Bad Request"
+  },
+  {
+    "koreUserId": "koreUser4",
+    "botId": "bot4",
+    "accountId": "account4",
+    "customerId": 1045303,
+    "transactionsData_0.reasonCode": "RC6",
+    "transactionsData_0.transactionId": "TID6",
+    "transactionsData_1.reasonCode": "RC7",
+    "transactionsData_1.transactionId": "TID7",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "koreUser5",
+    "botId": "bot5",
+    "accountId": "account5",
+    "customerId": 1045304,
+    "transactionsData_0.reasonCode": "RC8",
+    "transactionsData_0.transactionId": "TID8",
+    "transactionsData_1.reasonCode": "RC9",
+    "transactionsData_1.transactionId": "TID9",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "koreUser6",
+    "botId": "bot6",
+    "accountId": "account6",
+    "customerId": 1045305,
+    "transactionsData_0.reasonCode": "RC10",
+    "transactionsData_0.transactionId": "TID10",
+    "transactionsData_1.reasonCode": "RC11",
+    "transactionsData_1.transactionId": "TID11",
+    "statusCode": 400,
+    "scenario": "Bad Request"
+  },
+  {
+    "koreUserId": "koreUser7",
+    "botId": "bot7",
+    "accountId": "account7",
+    "customerId": 1045306,
+    "transactionsData_0.reasonCode": "RC12",
+    "transactionsData_0.transactionId": "TID12",
+    "transactionsData_1.reasonCode": "RC13",
+    "transactionsData_1.transactionId": "TID13",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "koreUser8",
+    "botId": "bot8",
+    "accountId": "account8",
+    "customerId": 1045307,
+    "transactionsData_0.reasonCode": "RC14",
+    "transactionsData_0.transactionId": "TID14",
+    "transactionsData_1.reasonCode": "RC15",
+    "transactionsData_1.transactionId": "TID15",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "koreUser9",
+    "botId": "bot9",
+    "accountId": "account9",
+    "customerId": 1045308,
+    "transactionsData_0.reasonCode": "RC16",
+    "transactionsData_0.transactionId": "TID16",
+    "transactionsData_1.reasonCode": "RC17",
+    "transactionsData_1.transactionId": "TID17",
+    "statusCode": 400,
+    "scenario": "Bad Request"
+  },
+  {
+    "koreUserId": "koreUser10",
+    "botId": "bot10",
+    "accountId": "account10",
+    "customerId": 1045309,
+    "transactionsData_0.reasonCode": "RC18",
+    "transactionsData_0.transactionId": "TID18",
+    "transactionsData_1.reasonCode": "RC19",
+    "transactionsData_1.transactionId": "TID19",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  }
+]

@@ -1,0 +1,100 @@
+[
+  {
+    "koreUserId": "KU123",
+    "botId": "B123",
+    "accountId": "A123",
+    "customerId": 1045300,
+    "email": "John@gmail.com",
+    "phone": 1234567890,
+    "isPrimaryMobileNumber": true,
+    "location": "New York",
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "KU124",
+    "botId": "B124",
+    "accountId": "A124",
+    "customerId": 1045301,
+    "email": "Jane@gmail.com",
+    "alternatePhoneNumber": 9876543210,
+    "isAlternateMobileNumber": true,
+    "location": "Los Angeles",
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "KU125",
+    "botId": "B125",
+    "accountId": "A125",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU126",
+    "botId": "B126",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU127",
+    "botId": "B127",
+    "accountId": "A127",
+    "customerId": 1045302,
+    "email": "InvalidEmail",
+    "phone": 1234567891,
+    "isPrimaryMobileNumber": true,
+    "location": "Chicago",
+    "statusCode": 400,
+    "scenario": "Bad Request"
+  },
+  {
+    "koreUserId": "KU128",
+    "botId": "B128",
+    "accountId": "A128",
+    "customerId": 1045303,
+    "email": "Sam@gmail.com",
+    "phone": 1234567892,
+    "isPrimaryMobileNumber": true,
+    "location": "Houston",
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "KU129",
+    "botId": "B129",
+    "accountId": "A129",
+    "customerId": 1045304,
+    "email": "Emma@gmail.com",
+    "alternatePhoneNumber": 9876543211,
+    "isAlternateMobileNumber": true,
+    "location": "Phoenix",
+    "statusCode": 200,
+    "scenario": "successful operation"
+  },
+  {
+    "koreUserId": "KU130",
+    "botId": "B130",
+    "accountId": "A130",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU131",
+    "botId": "B131",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU132",
+    "botId": "B132",
+    "accountId": "A132",
+    "customerId": 1045305,
+    "email": "InvalidEmail",
+    "phone": 1234567893,
+    "isPrimaryMobileNumber": true,
+    "location": "Philadelphia",
+    "statusCode": 400,
+    "scenario": "Bad Request"
+  }
+]

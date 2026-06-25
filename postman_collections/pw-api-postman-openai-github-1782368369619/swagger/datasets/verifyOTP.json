@@ -1,0 +1,170 @@
+[
+  {
+    "code": 1234,
+    "customerId": 1045300,
+    "statusCode": 200,
+    "scenario": "OTP verifid successfully"
+  },
+  {
+    "code": 1235,
+    "customerId": 1045301,
+    "statusCode": 200,
+    "scenario": "OTP verifid successfully"
+  },
+  {
+    "code": 1236,
+    "customerId": 1045302,
+    "statusCode": 200,
+    "scenario": "OTP verifid successfully"
+  },
+  {
+    "customerId": 1045303,
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "code": 1237,
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "code": 1238,
+    "customerId": 1045304,
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "code": 1239,
+    "customerId": 1045305,
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "code": 1240,
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "customerId": 1045306,
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "code": 1241,
+    "customerId": 1045307,
+    "statusCode": 200,
+    "scenario": "OTP verifid successfully"
+  },
+  {
+    "code": 1242,
+    "customerId": 1045308,
+    "statusCode": 200,
+    "scenario": "OTP verifid successfully"
+  },
+  {
+    "code": 1243,
+    "customerId": 1045309,
+    "statusCode": 200,
+    "scenario": "OTP verifid successfully"
+  },
+  {
+    "customerId": 1045310,
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "code": 1244,
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "code": 1245,
+    "customerId": 1045311,
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "code": 1246,
+    "customerId": 1045312,
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "code": 1247,
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "customerId": 1045313,
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "code": 1248,
+    "customerId": 1045314,
+    "statusCode": 200,
+    "scenario": "OTP verifid successfully"
+  },
+  {
+    "code": 1249,
+    "customerId": 1045315,
+    "statusCode": 200,
+    "scenario": "OTP verifid successfully"
+  },
+  {
+    "code": 1250,
+    "customerId": 1045316,
+    "statusCode": 200,
+    "scenario": "OTP verifid successfully"
+  },
+  {
+    "customerId": 1045317,
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "code": 1251,
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "code": 1252,
+    "customerId": 1045318,
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "code": 1253,
+    "customerId": 1045319,
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "code": 1254,
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "customerId": 1045320,
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "code": 1255,
+    "customerId": 1045321,
+    "statusCode": 200,
+    "scenario": "OTP verifid successfully"
+  },
+  {
+    "code": 1256,
+    "customerId": 1045322,
+    "statusCode": 200,
+    "scenario": "OTP verifid successfully"
+  },
+  {
+    "code": 1257,
+    "customerId": 1045323,
+    "statusCode": 200,
+    "scenario": "OTP verifid successfully"
+  }
+]
