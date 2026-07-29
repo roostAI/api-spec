@@ -1,0 +1,161 @@
+[
+  {
+    "koreUserId": "KU1234",
+    "botId": "BID123",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "KU1234",
+    "botId": "BID123",
+    "accountId": "AID123",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "KU1234",
+    "botId": "BID123",
+    "accountId": "AID123",
+    "customerId": 1045300,
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "KU1234",
+    "botId": "BID123",
+    "accountId": "AID123",
+    "customerId": 1045300,
+    "ssNumber": "SSN123",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "KU1234",
+    "botId": "BID123",
+    "accountId": "AID123",
+    "customerId": 1045300,
+    "ssNumber": "SSN123",
+    "ssnShort": "SSS123",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "KU1234",
+    "botId": "BID123",
+    "accountId": "AID123",
+    "customerId": 1045300,
+    "ssNumber": "SSN123",
+    "ssnShort": "SSS123",
+    "accountNumber": [
+      "1042345"
+    ],
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "KU1234",
+    "botId": "BID123",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU1234",
+    "botId": "BID123",
+    "accountId": "AID123",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU1234",
+    "botId": "BID123",
+    "accountId": "AID123",
+    "customerId": 1045300,
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU1234",
+    "botId": "BID123",
+    "accountId": "AID123",
+    "customerId": 1045300,
+    "ssNumber": "SSN123",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU1234",
+    "botId": "BID123",
+    "accountId": "AID123",
+    "customerId": 1045300,
+    "ssNumber": "SSN123",
+    "ssnShort": "SSS123",
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU1234",
+    "botId": "BID123",
+    "accountId": "AID123",
+    "customerId": 1045300,
+    "ssNumber": "SSN123",
+    "ssnShort": "SSS123",
+    "accountNumber": [
+      "1042345"
+    ],
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU1234",
+    "botId": "BID123",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU1234",
+    "botId": "BID123",
+    "accountId": "AID123",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU1234",
+    "botId": "BID123",
+    "accountId": "AID123",
+    "customerId": 1045300,
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU1234",
+    "botId": "BID123",
+    "accountId": "AID123",
+    "customerId": 1045300,
+    "ssNumber": "SSN123",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU1234",
+    "botId": "BID123",
+    "accountId": "AID123",
+    "customerId": 1045300,
+    "ssNumber": "SSN123",
+    "ssnShort": "SSS123",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU1234",
+    "botId": "BID123",
+    "accountId": "AID123",
+    "customerId": 1045300,
+    "ssNumber": "SSN123",
+    "ssnShort": "SSS123",
+    "accountNumber": [
+      "1042345"
+    ],
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  }
+]

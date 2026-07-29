@@ -1,0 +1,145 @@
+[
+  {
+    "koreUserId": "KU12345",
+    "botId": "BID123",
+    "accountId": "AC123",
+    "customerId": 1045300,
+    "email": "John@gmail.com",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "KU12346",
+    "botId": "BID124",
+    "accountId": "AC124",
+    "customerId": 1045301,
+    "email": "John1@gmail.com",
+    "secondaryEmail": "John2@gmail.com",
+    "subscribe": true,
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "botId": "BID125",
+    "accountId": "AC125",
+    "customerId": 1045302,
+    "email": "John3@gmail.com",
+    "statusCode": 400,
+    "scenario": "Bad Request"
+  },
+  {
+    "koreUserId": "KU12347",
+    "botId": "BID126",
+    "accountId": "AC126",
+    "customerId": 1045303,
+    "email": "John4@gmail.com",
+    "secondaryEmail": "John5@gmail.com",
+    "subscribe": "yes",
+    "statusCode": 400,
+    "scenario": "Bad Request"
+  },
+  {
+    "koreUserId": "KU12348",
+    "botId": "BID127",
+    "accountId": "AC127",
+    "customerId": "1045304",
+    "email": "John6@gmail.com",
+    "statusCode": 400,
+    "scenario": "Bad Request"
+  },
+  {
+    "koreUserId": "KU12349",
+    "botId": "BID128",
+    "accountId": "AC128",
+    "email": "John7@gmail.com",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU12350",
+    "botId": "BID129",
+    "accountId": "AC129",
+    "customerId": 1045305,
+    "email": "John8@gmail.com",
+    "secondaryEmail": "John9@gmail.com",
+    "subscribe": true,
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU12351",
+    "botId": "BID130",
+    "accountId": "AC130",
+    "customerId": 1045306,
+    "email": "John10@gmail.com",
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "koreUserId": "KU12352",
+    "botId": "BID131",
+    "accountId": "AC131",
+    "customerId": 1045307,
+    "email": "John11@gmail.com",
+    "secondaryEmail": "John12@gmail.com",
+    "subscribe": true,
+    "statusCode": 200,
+    "scenario": "success"
+  },
+  {
+    "botId": "BID132",
+    "accountId": "AC132",
+    "customerId": 1045308,
+    "email": "John13@gmail.com",
+    "statusCode": 400,
+    "scenario": "Bad Request"
+  },
+  {
+    "koreUserId": "KU12353",
+    "botId": "BID133",
+    "accountId": "AC133",
+    "customerId": 1045309,
+    "email": "John14@gmail.com",
+    "secondaryEmail": "John15@gmail.com",
+    "subscribe": "yes",
+    "statusCode": 400,
+    "scenario": "Bad Request"
+  },
+  {
+    "koreUserId": "KU12354",
+    "botId": "BID134",
+    "accountId": "AC134",
+    "customerId": "1045310",
+    "email": "John16@gmail.com",
+    "statusCode": 400,
+    "scenario": "Bad Request"
+  },
+  {
+    "koreUserId": "KU12355",
+    "botId": "BID135",
+    "accountId": "AC135",
+    "email": "John17@gmail.com",
+    "statusCode": 404,
+    "scenario": "Error: Not Found"
+  },
+  {
+    "koreUserId": "KU12356",
+    "botId": "BID136",
+    "accountId": "AC136",
+    "customerId": 1045311,
+    "email": "John18@gmail.com",
+    "secondaryEmail": "John19@gmail.com",
+    "subscribe": true,
+    "statusCode": 401,
+    "scenario": "Error: Authorisation failed."
+  },
+  {
+    "koreUserId": "KU12357",
+    "botId": "BID137",
+    "accountId": "AC137",
+    "customerId": 1045312,
+    "email": "John20@gmail.com",
+    "statusCode": 200,
+    "scenario": "success"
+  }
+]

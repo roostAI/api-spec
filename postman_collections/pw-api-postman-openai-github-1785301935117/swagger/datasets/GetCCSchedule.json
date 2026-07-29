@@ -1,0 +1,268 @@
+[
+  {
+    "koreUserId": "KU12345",
+    "botId": "BID123",
+    "accountId": "ACC123",
+    "customerId": 1045300,
+    "status": "active",
+    "statusCode": 200,
+    "scenario": "Success"
+  },
+  {
+    "koreUserId": "KU12346",
+    "botId": "BID124",
+    "accountId": "ACC124",
+    "customerId": 1045301,
+    "status": "inactive",
+    "statusCode": 200,
+    "scenario": "Success"
+  },
+  {
+    "koreUserId": "KU12347",
+    "botId": "BID125",
+    "statusCode": 400,
+    "scenario": "Bad Request"
+  },
+  {
+    "koreUserId": "KU12348",
+    "botId": "BID126",
+    "accountId": "ACC126",
+    "customerId": 1045303,
+    "status": "invalid_status",
+    "statusCode": 400,
+    "scenario": "Bad Request"
+  },
+  {
+    "koreUserId": "KU12349",
+    "botId": "invalid_botId",
+    "accountId": "ACC127",
+    "customerId": 1045304,
+    "status": "active",
+    "statusCode": 404,
+    "scenario": "Resource Not Found"
+  },
+  {
+    "koreUserId": "KU12350",
+    "botId": "BID128",
+    "accountId": "ACC128",
+    "customerId": 1045305,
+    "status": "active",
+    "statusCode": 401,
+    "scenario": "Authorisation Failed"
+  },
+  {
+    "koreUserId": "KU12351",
+    "botId": "BID129",
+    "accountId": "ACC129",
+    "customerId": 1045306,
+    "status": "inactive",
+    "statusCode": 200,
+    "scenario": "Success"
+  },
+  {
+    "koreUserId": "KU12352",
+    "botId": "BID130",
+    "accountId": "ACC130",
+    "statusCode": 400,
+    "scenario": "Bad Request"
+  },
+  {
+    "koreUserId": "KU12353",
+    "botId": "BID131",
+    "accountId": "ACC131",
+    "customerId": 1045308,
+    "status": "invalid_status",
+    "statusCode": 400,
+    "scenario": "Bad Request"
+  },
+  {
+    "koreUserId": "KU12354",
+    "botId": "invalid_botId",
+    "accountId": "ACC132",
+    "customerId": 1045309,
+    "status": "active",
+    "statusCode": 404,
+    "scenario": "Resource Not Found"
+  },
+  {
+    "koreUserId": "KU12355",
+    "botId": "BID133",
+    "accountId": "ACC133",
+    "customerId": 1045310,
+    "status": "active",
+    "statusCode": 401,
+    "scenario": "Authorisation Failed"
+  },
+  {
+    "koreUserId": "KU12356",
+    "botId": "BID134",
+    "accountId": "ACC134",
+    "customerId": 1045311,
+    "status": "inactive",
+    "statusCode": 200,
+    "scenario": "Success"
+  },
+  {
+    "koreUserId": "KU12357",
+    "botId": "BID135",
+    "accountId": "ACC135",
+    "statusCode": 400,
+    "scenario": "Bad Request"
+  },
+  {
+    "koreUserId": "KU12358",
+    "botId": "BID136",
+    "accountId": "ACC136",
+    "customerId": 1045313,
+    "status": "invalid_status",
+    "statusCode": 400,
+    "scenario": "Bad Request"
+  },
+  {
+    "koreUserId": "KU12359",
+    "botId": "invalid_botId",
+    "accountId": "ACC137",
+    "customerId": 1045314,
+    "status": "active",
+    "statusCode": 404,
+    "scenario": "Resource Not Found"
+  },
+  {
+    "koreUserId": "KU12360",
+    "botId": "BID138",
+    "accountId": "ACC138",
+    "customerId": 1045315,
+    "status": "active",
+    "statusCode": 401,
+    "scenario": "Authorisation Failed"
+  },
+  {
+    "koreUserId": "KU12361",
+    "botId": "BID139",
+    "accountId": "ACC139",
+    "customerId": 1045316,
+    "status": "inactive",
+    "statusCode": 200,
+    "scenario": "Success"
+  },
+  {
+    "koreUserId": "KU12362",
+    "botId": "BID140",
+    "accountId": "ACC140",
+    "statusCode": 400,
+    "scenario": "Bad Request"
+  },
+  {
+    "koreUserId": "KU12363",
+    "botId": "BID141",
+    "accountId": "ACC141",
+    "customerId": 1045318,
+    "status": "invalid_status",
+    "statusCode": 400,
+    "scenario": "Bad Request"
+  },
+  {
+    "koreUserId": "KU12364",
+    "botId": "invalid_botId",
+    "accountId": "ACC142",
+    "customerId": 1045319,
+    "status": "active",
+    "statusCode": 404,
+    "scenario": "Resource Not Found"
+  },
+  {
+    "koreUserId": "KU12365",
+    "botId": "BID143",
+    "accountId": "ACC143",
+    "customerId": 1045320,
+    "status": "active",
+    "statusCode": 401,
+    "scenario": "Authorisation Failed"
+  },
+  {
+    "koreUserId": "KU12366",
+    "botId": "BID144",
+    "accountId": "ACC144",
+    "customerId": 1045321,
+    "status": "inactive",
+    "statusCode": 200,
+    "scenario": "Success"
+  },
+  {
+    "koreUserId": "KU12367",
+    "botId": "BID145",
+    "accountId": "ACC145",
+    "statusCode": 400,
+    "scenario": "Bad Request"
+  },
+  {
+    "koreUserId": "KU12368",
+    "botId": "BID146",
+    "accountId": "ACC146",
+    "customerId": 1045323,
+    "status": "invalid_status",
+    "statusCode": 400,
+    "scenario": "Bad Request"
+  },
+  {
+    "koreUserId": "KU12369",
+    "botId": "invalid_botId",
+    "accountId": "ACC147",
+    "customerId": 1045324,
+    "status": "active",
+    "statusCode": 404,
+    "scenario": "Resource Not Found"
+  },
+  {
+    "koreUserId": "KU12370",
+    "botId": "BID148",
+    "accountId": "ACC148",
+    "customerId": 1045325,
+    "status": "active",
+    "statusCode": 401,
+    "scenario": "Authorisation Failed"
+  },
+  {
+    "koreUserId": "KU12371",
+    "botId": "BID149",
+    "accountId": "ACC149",
+    "customerId": 1045326,
+    "status": "inactive",
+    "statusCode": 200,
+    "scenario": "Success"
+  },
+  {
+    "koreUserId": "KU12372",
+    "botId": "BID150",
+    "accountId": "ACC150",
+    "statusCode": 400,
+    "scenario": "Bad Request"
+  },
+  {
+    "koreUserId": "KU12373",
+    "botId": "BID151",
+    "accountId": "ACC151",
+    "customerId": 1045328,
+    "status": "invalid_status",
+    "statusCode": 400,
+    "scenario": "Bad Request"
+  },
+  {
+    "koreUserId": "KU12374",
+    "botId": "invalid_botId",
+    "accountId": "ACC152",
+    "customerId": 1045329,
+    "status": "active",
+    "statusCode": 404,
+    "scenario": "Resource Not Found"
+  },
+  {
+    "koreUserId": "KU12375",
+    "botId": "BID153",
+    "accountId": "ACC153",
+    "customerId": 1045330,
+    "status": "active",
+    "statusCode": 401,
+    "scenario": "Authorisation Failed"
+  }
+]
